@@ -26,3 +26,4 @@
 - make sprite
 - make mining environment
 - create main menu
+- create mining scene
