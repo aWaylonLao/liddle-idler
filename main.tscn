@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://c7gcd6u6pdd30"]
 
+[ext_resource type="Script" uid="uid://bos01gckuy5th" path="res://main.gd" id="1_ig7tw"]
+
 [node name="Control" type="Control" unique_id=112540775]
 layout_mode = 3
 anchors_preset = 15
@@ -7,6 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ig7tw")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=700808816]
 layout_mode = 0
@@ -20,3 +23,5 @@ text = "Gold: 0"
 [node name="Button" type="Button" parent="VBoxContainer" unique_id=937661154]
 layout_mode = 2
 text = "Click Me"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
