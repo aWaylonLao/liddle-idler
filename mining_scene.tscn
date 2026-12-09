@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://brvrdrs17i688"]
 
+[ext_resource type="Texture2D" uid="uid://1kauxf0pd67b" path="res://icon.svg" id="1_gcrih"]
+
 [node name="MiningScene" type="Control" unique_id=79010557]
 layout_mode = 3
 anchors_preset = 15
@@ -23,3 +25,15 @@ layout_mode = 2
 unique_name_in_owner = true
 layout_mode = 2
 text = "Ore: 0"
+
+[node name="MinerSpot" type="Control" parent="CenterContainer/VBoxContainer" unique_id=1081028349]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+
+[node name="Miner" type="TextureRect" parent="CenterContainer/VBoxContainer/MinerSpot" unique_id=2065897297]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 128.0
+texture = ExtResource("1_gcrih")
+expand_mode = 1
