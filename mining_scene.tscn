@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://brvrdrs17i688"]
 
-[ext_resource type="Texture2D" uid="uid://1kauxf0pd67b" path="res://icon.svg" id="1_gcrih"]
+[ext_resource type="Texture2D" uid="uid://1kauxf0pd67b" path="res://_placeholders/icon.svg" id="1_gcrih"]
 [ext_resource type="Script" uid="uid://bijurpb0dunib" path="res://mining_scene.gd" id="1_kg8kd"]
-[ext_resource type="Texture2D" uid="uid://dwllqcbe0e7cp" path="res://miningBackground.png" id="2_31yg1"]
+[ext_resource type="Texture2D" uid="uid://dwllqcbe0e7cp" path="res://_placeholders/miningBackground.png" id="2_31yg1"]
 [ext_resource type="Script" uid="uid://cnw6di5topiq6" path="res://miner.gd" id="3_f3q6d"]
 
 [node name="MiningScene" type="Control" unique_id=79010557]

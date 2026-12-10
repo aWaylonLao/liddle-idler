@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bknto061q0fuy"]
 
-[ext_resource type="Texture2D" uid="uid://bjko83kbubk1l" path="res://smithingBackground.png" id="1_3u53e"]
+[ext_resource type="Texture2D" uid="uid://bjko83kbubk1l" path="res://_placeholders/smithingBackground.png" id="1_3u53e"]
 
 [node name="Control" type="Control" unique_id=1768319312]
 layout_mode = 3

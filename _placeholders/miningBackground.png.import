@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjko83kbubk1l"
-path="res://.godot/imported/smithingBackground.png-df7359894190191427b1a79c6e77d9c5.ctex"
+uid="uid://dwllqcbe0e7cp"
+path="res://.godot/imported/miningBackground.png-4f6cb29187d27a5c383d2f74438c7bdd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://smithingBackground.png"
-dest_files=["res://.godot/imported/smithingBackground.png-df7359894190191427b1a79c6e77d9c5.ctex"]
+source_file="res://_placeholders/miningBackground.png"
+dest_files=["res://.godot/imported/miningBackground.png-4f6cb29187d27a5c383d2f74438c7bdd.ctex"]
 
 [params]
 
