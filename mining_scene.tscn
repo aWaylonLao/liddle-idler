@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://1kauxf0pd67b" path="res://icon.svg" id="1_gcrih"]
 [ext_resource type="Script" uid="uid://bijurpb0dunib" path="res://mining_scene.gd" id="1_kg8kd"]
+[ext_resource type="Script" uid="uid://cnw6di5topiq6" path="res://miner.gd" id="3_f3q6d"]
 
 [node name="MiningScene" type="Control" unique_id=79010557]
 layout_mode = 3
@@ -40,6 +41,7 @@ offset_right = 128.0
 offset_bottom = 128.0
 texture = ExtResource("1_gcrih")
 expand_mode = 1
+script = ExtResource("3_f3q6d")
 
 [node name="MineTimer" type="Timer" parent="." unique_id=605530584]
 unique_name_in_owner = true
