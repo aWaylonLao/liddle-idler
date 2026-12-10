@@ -25,4 +25,3 @@
 ## ToDo
 - make sprite
 - create main menu
-- create mining scene
