@@ -23,6 +23,6 @@
 - Don't commit the `.godot/` folder. It's a local cache that Godot regenerates.
 
 ## ToDo
-- make sprite and update placeholders
+- make sprite and add to _placeholder folder
 - create main menu
-- try out test
+- create smithing scene
