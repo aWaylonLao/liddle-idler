@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://1kauxf0pd67b" path="res://icon.svg" id="1_gcrih"]
 [ext_resource type="Script" uid="uid://bijurpb0dunib" path="res://mining_scene.gd" id="1_kg8kd"]
+[ext_resource type="Texture2D" uid="uid://dwllqcbe0e7cp" path="res://miningBackground.png" id="2_31yg1"]
 [ext_resource type="Script" uid="uid://cnw6di5topiq6" path="res://miner.gd" id="3_f3q6d"]
 
 [node name="MiningScene" type="Control" unique_id=79010557]
@@ -13,28 +14,43 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_kg8kd")
 
-[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1314817825]
+[node name="MineTimer" type="Timer" parent="." unique_id=605530584]
+unique_name_in_owner = true
+autostart = true
+
+[node name="Background" type="TextureRect" parent="." unique_id=1766915324]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_31yg1")
+expand_mode = 1
+stretch_mode = 6
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=78998152]
-layout_mode = 2
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=78998152]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 55.0
+offset_right = 94.0
+offset_bottom = 78.0
 theme_override_constants/separation = 15
 
-[node name="OreLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=2053302873]
+[node name="OreLabel" type="Label" parent="VBoxContainer" unique_id=2053302873]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Ore: 0"
 
-[node name="MinerSpot" type="Control" parent="CenterContainer/VBoxContainer" unique_id=1081028349]
+[node name="MinerSpot" type="Control" parent="." unique_id=1081028349]
 custom_minimum_size = Vector2(128, 128)
-layout_mode = 2
+anchors_preset = 0
+offset_left = 423.0
+offset_top = 402.0
+offset_right = 551.0
+offset_bottom = 530.0
 
-[node name="Miner" type="TextureRect" parent="CenterContainer/VBoxContainer/MinerSpot" unique_id=2065897297]
+[node name="Miner" type="TextureRect" parent="MinerSpot" unique_id=2065897297]
 unique_name_in_owner = true
 layout_mode = 0
 offset_right = 128.0
@@ -42,7 +58,3 @@ offset_bottom = 128.0
 texture = ExtResource("1_gcrih")
 expand_mode = 1
 script = ExtResource("3_f3q6d")
-
-[node name="MineTimer" type="Timer" parent="." unique_id=605530584]
-unique_name_in_owner = true
-autostart = true
