@@ -23,5 +23,5 @@
 - Don't commit the `.godot/` folder. It's a local cache that Godot regenerates.
 
 ## ToDo
-- make sprite
+- make sprite and update placeholders
 - create main menu
