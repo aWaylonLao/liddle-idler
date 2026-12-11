@@ -15,7 +15,6 @@
    ```
 2. Open Godot 4.7. In the Project Manager, click **Import** and select the `project.godot` file in the cloned folder.
 3. Click **Import & Edit**. Godot imports the assets on first open, which creates the `.godot/` folder. Git ignores that folder.
-4. Press **F5** (or the ▶ Play button) to run the project. The main scene is `main.tscn`.
 
 ## Notes
 
