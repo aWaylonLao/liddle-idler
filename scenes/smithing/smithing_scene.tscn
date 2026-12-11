@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://bknto061q0fuy"]
 
+[ext_resource type="Script" uid="uid://qn0e7gdfpngg" path="res://scenes/smithing/scripts/smithing_scene.gd" id="1_ha6re"]
 [ext_resource type="Texture2D" uid="uid://bjko83kbubk1l" path="res://assets/smithingBackground.png" id="1_x38xx"]
+[ext_resource type="Texture2D" uid="uid://1kauxf0pd67b" path="res://assets/icon.svg" id="2_3echt"]
+[ext_resource type="Script" uid="uid://r4mka8601ex5" path="res://scenes/smithing/scripts/smith.gd" id="3_ha6re"]
 
 [node name="Control" type="Control" unique_id=1768319312]
 layout_mode = 3
@@ -9,6 +12,11 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ha6re")
+
+[node name="SmithTimer" type="Timer" parent="." unique_id=163448936]
+unique_name_in_owner = true
+autostart = true
 
 [node name="Background" type="TextureRect" parent="." unique_id=1776241510]
 layout_mode = 1
@@ -20,3 +28,20 @@ grow_vertical = 2
 texture = ExtResource("1_x38xx")
 expand_mode = 1
 stretch_mode = 6
+
+[node name="SmithSpot" type="Control" parent="." unique_id=1728926497]
+custom_minimum_size = Vector2(128, 128)
+anchors_preset = 0
+offset_left = 768.0
+offset_top = 437.0
+offset_right = 896.0
+offset_bottom = 565.0
+
+[node name="Smither" type="TextureRect" parent="SmithSpot" unique_id=478141427]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 128.0
+texture = ExtResource("2_3echt")
+expand_mode = 1
+script = ExtResource("3_ha6re")

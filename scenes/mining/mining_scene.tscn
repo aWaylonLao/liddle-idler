@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bijurpb0dunib" path="res://scenes/mining/scripts/mining_scene.gd" id="1_bcc77"]
 [ext_resource type="Texture2D" uid="uid://dwllqcbe0e7cp" path="res://assets/miningBackground.png" id="2_7hfs6"]
 [ext_resource type="Texture2D" uid="uid://1kauxf0pd67b" path="res://assets/icon.svg" id="3_t68cm"]
-[ext_resource type="Script" uid="uid://cnw6di5topiq6" path="res://scenes/mining/scripts/miner.gd" id="4_yj5ej"]
+[ext_resource type="Script" uid="uid://cnw6di5topiq6" path="res://scenes/mining/scripts/miner.gd" id="4_7hfs6"]
 
 [node name="MiningScene" type="Control" unique_id=79010557]
 layout_mode = 3
@@ -57,4 +57,4 @@ offset_right = 128.0
 offset_bottom = 128.0
 texture = ExtResource("3_t68cm")
 expand_mode = 1
-script = ExtResource("4_yj5ej")
+script = ExtResource("4_7hfs6")
