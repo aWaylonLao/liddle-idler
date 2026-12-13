@@ -25,3 +25,4 @@
 - make sprite
 - make background for smithing
 - create main menu
+- let ore count carry over from different scenes
