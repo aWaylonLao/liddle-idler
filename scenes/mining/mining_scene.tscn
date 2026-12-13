@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://brvrdrs17i688"]
 
 [ext_resource type="Script" uid="uid://bijurpb0dunib" path="res://scenes/mining/scripts/mining_scene.gd" id="1_bcc77"]
-[ext_resource type="Texture2D" uid="uid://dwllqcbe0e7cp" path="res://assets/miningBackground.png" id="2_7hfs6"]
+[ext_resource type="Texture2D" uid="uid://ba2nop0xlngpo" path="res://assets/miningbg-test_v1.png" id="2_bcc77"]
 [ext_resource type="Texture2D" uid="uid://1kauxf0pd67b" path="res://assets/icon.svg" id="3_t68cm"]
 [ext_resource type="Script" uid="uid://cnw6di5topiq6" path="res://scenes/mining/scripts/miner.gd" id="4_7hfs6"]
 
@@ -25,7 +25,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_7hfs6")
+texture = ExtResource("2_bcc77")
 expand_mode = 1
 stretch_mode = 6
 
