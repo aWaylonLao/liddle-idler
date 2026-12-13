@@ -42,19 +42,13 @@ unique_name_in_owner = true
 layout_mode = 2
 text = "Ore: 0"
 
-[node name="MinerSpot" type="Control" parent="." unique_id=1081028349]
-custom_minimum_size = Vector2(128, 128)
-anchors_preset = 0
+[node name="Miner" type="TextureRect" parent="." unique_id=2065897297]
+unique_name_in_owner = true
+layout_mode = 0
 offset_left = 423.0
 offset_top = 402.0
 offset_right = 551.0
 offset_bottom = 530.0
-
-[node name="Miner" type="TextureRect" parent="MinerSpot" unique_id=2065897297]
-unique_name_in_owner = true
-layout_mode = 0
-offset_right = 128.0
-offset_bottom = 128.0
 texture = ExtResource("3_t68cm")
 expand_mode = 1
 script = ExtResource("4_7hfs6")
