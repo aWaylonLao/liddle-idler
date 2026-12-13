@@ -52,3 +52,12 @@ offset_bottom = 530.0
 texture = ExtResource("3_t68cm")
 expand_mode = 1
 script = ExtResource("4_7hfs6")
+
+[node name="SmithingButton" type="Button" parent="." unique_id=1537527474]
+unique_name_in_owner = true
+layout_mode = 1
+offset_left = 85.0
+offset_top = 615.0
+offset_right = 211.0
+offset_bottom = 646.0
+text = "Go To Smithing"

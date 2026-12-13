@@ -25,4 +25,3 @@
 - make sprite
 - make background for smithing
 - create main menu
-- create button to transition from mining to smithing

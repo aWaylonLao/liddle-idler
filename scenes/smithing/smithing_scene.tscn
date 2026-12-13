@@ -39,3 +39,12 @@ offset_bottom = 565.0
 texture = ExtResource("2_3echt")
 expand_mode = 1
 script = ExtResource("3_ha6re")
+
+[node name="MiningButton" type="Button" parent="." unique_id=330016272]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 66.0
+offset_top = 614.0
+offset_right = 173.0
+offset_bottom = 645.0
+text = "Go to Mining"
