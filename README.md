@@ -22,6 +22,7 @@
 - Don't commit the `.godot/` folder. It's a local cache that Godot regenerates.
 
 ## ToDo
-- make sprite and add to _placeholder folder
+- make sprite
+- make background for smithing
 - create main menu
-- create smithing scene
+- create button to transition from mining to smithing
