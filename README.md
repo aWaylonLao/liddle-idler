@@ -21,8 +21,13 @@
 - Line endings are normalized to LF using `.gitattributes`. Editor settings come from `.editorconfig`.
 - Don't commit the `.godot/` folder. It's a local cache that Godot regenerates.
 
+## Design Notes
+
+- UI could be a viewport with menu below
+- Art style could be lived-in urban futuristic space
+
 ## ToDo
-- make sprite
-- make background for smithing
-- create main menu
-- let ore count carry over from different scenes
+- make ship sprite for mining
+- make a scene for selling
+- make a main menu
+- make a scene for customization
