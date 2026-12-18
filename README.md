@@ -31,3 +31,4 @@
 - make a scene for selling
 - make a main menu
 - make a scene for customization
+- make a hub menu scene that branch out to the different scenes
