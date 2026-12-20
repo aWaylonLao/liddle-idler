@@ -24,15 +24,20 @@
    git pull
    ```
 2. Make changes
-3. Add changes to be committed to remote
+3. Check what files were changed
+   ```sh
+   git status
+   ```
+4. Add changes to be committed to remote (use the relevant one)
    ```sh
    git add -u
+   git add -A
    ```
-4. Commit changes with a meaningful message
+5. Commit changes with a meaningful message
    ```sh
    git commit -m "meaningful message here"
    ```
-5. Push changes to remote
+6. Push changes to remote
    ```sh
    git push
    ```
