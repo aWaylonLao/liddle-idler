@@ -57,8 +57,6 @@
 - Art style could be lived-in urban futuristic space
 
 ## ToDo
-- make ship sprite for mining
 - make a scene for selling
-- make a main menu
 - make a scene for customization
 - make a hub menu scene that branch out to the different scenes
