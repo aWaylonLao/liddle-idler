@@ -28,6 +28,10 @@
    ```sh
    git status
    ```
+   If you made a wrong change or don't want to keep your changes, you can do a reset
+   ```sh
+   git reset --hard
+   ```
 4. Add changes to be committed to remote (use the relevant one)
    ```sh
    git add -u
