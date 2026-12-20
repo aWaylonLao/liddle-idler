@@ -12,7 +12,7 @@ func _process(delta: float) -> void:
 
 # Starts game when pressed.
 func _on_start_button_pressed() -> void:
-	pass # Replace with scene.
+	get_tree().change_scene_to_file("res://scenes/hub_menu.tscn")
 
 # Exits game when pressed.
 func _on_exit_button_pressed() -> void:

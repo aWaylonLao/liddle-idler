@@ -3,10 +3,6 @@
 [ext_resource type="Script" uid="uid://6rf7baehftw3" path="res://scenes/mainMenu/main_menu_scene.gd" id="1_6venh"]
 [ext_resource type="Texture2D" uid="uid://cqs001lbxotj0" path="res://assets/Paint_Space_Background.png" id="1_sr6xs"]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xb68a"]
-texture = ExtResource("1_sr6xs")
-modulate_color = Color(0.6872149, 0.68721503, 0.6872149, 1)
-
 [sub_resource type="FontFile" id="FontFile_h124s"]
 cache/0/variation_coordinates = {}
 cache/0/face_index = 0
@@ -60,14 +56,16 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 script = ExtResource("1_6venh")
 
-[node name="Menu_Background" type="Panel" parent="." unique_id=1818822945]
+[node name="Main_Menu_Background" type="TextureRect" parent="." unique_id=956440303]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_xb68a")
+texture = ExtResource("1_sr6xs")
+expand_mode = 1
+stretch_mode = 6
 
 [node name="Title_Name" type="Label" parent="." unique_id=1984341559]
 layout_mode = 1
