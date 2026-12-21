@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c8vwflhmkpo06"]
 
-[ext_resource type="Script" uid="uid://6rf7baehftw3" path="res://scenes/mainMenu/main_menu_scene.gd" id="1_6venh"]
+[ext_resource type="Script" uid="uid://6rf7baehftw3" path="res://scenes/mainMenu/scripts/main_menu_scene.gd" id="1_6venh"]
 [ext_resource type="Texture2D" uid="uid://cqs001lbxotj0" path="res://assets/Paint_Space_Background.png" id="1_sr6xs"]
 
 [sub_resource type="FontFile" id="FontFile_h124s"]
