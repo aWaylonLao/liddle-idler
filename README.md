@@ -60,3 +60,5 @@
 - make a scene for selling
 - make a scene for customization
 - make a hub menu scene that branch out to the different scenes
+- figure out logic/system for buying/selling/upgrading
+- figure out logic/system for customization
