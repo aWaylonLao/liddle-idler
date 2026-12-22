@@ -25,9 +25,9 @@ stretch_mode = 6
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=354458265]
 layout_mode = 0
 offset_left = 31.0
-offset_top = 453.0
+offset_top = 465.0
 offset_right = 1118.0
-offset_bottom = 517.0
+offset_bottom = 529.0
 theme_override_constants/separation = 43
 alignment = 1
 
@@ -50,9 +50,9 @@ icon = ExtResource("2_wpp88")
 [node name="HBoxContainer2" type="HBoxContainer" parent="." unique_id=806841072]
 layout_mode = 0
 offset_left = 31.0
-offset_top = 549.0
+offset_top = 555.0
 offset_right = 1118.0
-offset_bottom = 613.0
+offset_bottom = 619.0
 theme_override_constants/separation = 43
 alignment = 1
 
