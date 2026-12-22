@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://8ewmxlqjo7rx"]
 
-[ext_resource type="Texture2D" uid="uid://bhimgj2k0xwig" path="res://assets/Hub Menu Draft plan.png" id="1_p0eh7"]
+[ext_resource type="Texture2D" uid="uid://14d448b4vl0s" path="res://assets/HudBase_Beta_v1.png" id="1_p0eh7"]
+[ext_resource type="Texture2D" uid="uid://bxtnml88lo0s4" path="res://assets/Button_Grn_n_v1.png" id="2_wpp88"]
 
 [node name="Hub_Menu" type="Control" unique_id=1265848876]
 layout_mode = 3
@@ -11,7 +12,62 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Hub_Menu_Background" type="TextureRect" parent="." unique_id=925165570]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 texture = ExtResource("1_p0eh7")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=354458265]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 453.0
+offset_right = 1118.0
+offset_bottom = 517.0
+theme_override_constants/separation = 43
+alignment = 1
+
+[node name="Button" type="Button" parent="HBoxContainer" unique_id=683393158]
+layout_mode = 2
+icon = ExtResource("2_wpp88")
+
+[node name="Button2" type="Button" parent="HBoxContainer" unique_id=1373455585]
+layout_mode = 2
+icon = ExtResource("2_wpp88")
+
+[node name="Button3" type="Button" parent="HBoxContainer" unique_id=1841508136]
+layout_mode = 2
+icon = ExtResource("2_wpp88")
+
+[node name="Button4" type="Button" parent="HBoxContainer" unique_id=1573371999]
+layout_mode = 2
+icon = ExtResource("2_wpp88")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="." unique_id=806841072]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 549.0
+offset_right = 1118.0
+offset_bottom = 613.0
+theme_override_constants/separation = 43
+alignment = 1
+
+[node name="Button" type="Button" parent="HBoxContainer2" unique_id=1192374409]
+layout_mode = 2
+icon = ExtResource("2_wpp88")
+
+[node name="Button2" type="Button" parent="HBoxContainer2" unique_id=500126175]
+layout_mode = 2
+icon = ExtResource("2_wpp88")
+
+[node name="Button3" type="Button" parent="HBoxContainer2" unique_id=1200920719]
+layout_mode = 2
+icon = ExtResource("2_wpp88")
+
+[node name="Button4" type="Button" parent="HBoxContainer2" unique_id=369288099]
+layout_mode = 2
+icon = ExtResource("2_wpp88")
