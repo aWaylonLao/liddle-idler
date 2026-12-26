@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://8ewmxlqjo7rx"]
 
+[ext_resource type="Script" uid="uid://bp5u5cby8e41v" path="res://scenes/hubMenu/scripts/hub_menu.gd" id="1_c3v2x"]
 [ext_resource type="Texture2D" uid="uid://14d448b4vl0s" path="res://assets/HudBase_Beta_v1.png" id="1_p0eh7"]
 [ext_resource type="Texture2D" uid="uid://bxtnml88lo0s4" path="res://assets/Button_Grn_n_v1.png" id="2_wpp88"]
 
@@ -10,6 +11,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_c3v2x")
 
 [node name="Hub_Menu_Background" type="TextureRect" parent="." unique_id=925165570]
 layout_mode = 1
@@ -31,9 +33,21 @@ offset_bottom = 529.0
 theme_override_constants/separation = 43
 alignment = 1
 
-[node name="Button" type="Button" parent="HBoxContainer" unique_id=683393158]
+[node name="MiningButton" type="Button" parent="HBoxContainer" unique_id=683393158]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
+
+[node name="Label" type="Label" parent="HBoxContainer/MiningButton" unique_id=2075201483]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 21
+text = "Mining"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Button2" type="Button" parent="HBoxContainer" unique_id=1373455585]
 layout_mode = 2
@@ -71,3 +85,5 @@ icon = ExtResource("2_wpp88")
 [node name="Button4" type="Button" parent="HBoxContainer2" unique_id=369288099]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
+
+[connection signal="pressed" from="HBoxContainer/MiningButton" to="." method="_on_mining_button_pressed"]
