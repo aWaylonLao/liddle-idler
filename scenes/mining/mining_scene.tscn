@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://bijurpb0dunib" path="res://scenes/mining/scripts/mining_scene.gd" id="1_bcc77"]
 [ext_resource type="Texture2D" uid="uid://bsajksvxplogt" path="res://assets/AsteroidField_beta_v2.png" id="2_7hfs6"]
-[ext_resource type="Texture2D" uid="uid://coki653abava7" path="res://assets/Ship_beta_v1.png" id="3_7hfs6"]
 [ext_resource type="Script" uid="uid://holl58s6m1j5" path="res://scenes/mining/scripts/spaceship.gd" id="4_bcc77"]
 [ext_resource type="Texture2D" uid="uid://cx42d6lkwk3nv" path="res://assets/AsteroidMain_beta_v1.png" id="5_t68cm"]
+[ext_resource type="Texture2D" uid="uid://b0q02of7tbax7" path="res://assets/Ship_beta_v2.png" id="5_yj5ej"]
 [ext_resource type="Script" uid="uid://ddi5vycbd4o7" path="res://scenes/mining/scripts/asteroid.gd" id="6_t68cm"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_0lob7"]
@@ -41,7 +41,7 @@ offset_left = 420.0
 offset_top = 232.0
 offset_right = 548.0
 offset_bottom = 360.0
-texture = ExtResource("3_7hfs6")
+texture = ExtResource("5_yj5ej")
 expand_mode = 1
 script = ExtResource("4_bcc77")
 
