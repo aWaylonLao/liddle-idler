@@ -13,7 +13,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_c3v2x")
 
-[node name="Viewport" type="Control" parent="." unique_id=1103931134]
+[node name="ScreenSlot" type="Control" parent="." unique_id=1103931134]
 unique_name_in_owner = true
 clip_contents = true
 layout_mode = 1
