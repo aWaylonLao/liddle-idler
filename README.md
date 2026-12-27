@@ -60,3 +60,4 @@
 - make a scene for customization
 - figure out logic/system for buying/selling/upgrading
 - figure out logic/system for customization
+- make scenes inside of viewport look better/fit better
