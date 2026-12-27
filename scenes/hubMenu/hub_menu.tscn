@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bp5u5cby8e41v" path="res://scenes/hubMenu/scripts/hub_menu.gd" id="1_c3v2x"]
 [ext_resource type="Texture2D" uid="uid://14d448b4vl0s" path="res://assets/HudBase_Beta_v1.png" id="1_p0eh7"]
-[ext_resource type="Texture2D" uid="uid://bxtnml88lo0s4" path="res://assets/Button_Grn_n_v1.png" id="2_wpp88"]
+[ext_resource type="Theme" uid="uid://chiqtdxtatd3a" path="res://assets/nav_button_theme.tres" id="3_salk1"]
 [ext_resource type="Script" uid="uid://je7wexwnlyne" path="res://scenes/hubMenu/scripts/nav_buttons.gd" id="4_oxlx6"]
 [ext_resource type="PackedScene" uid="uid://brvrdrs17i688" path="res://scenes/mining/mining_scene.tscn" id="5_k61yn"]
 [ext_resource type="PackedScene" uid="uid://bb2baawvpr60b" path="res://scenes/selling/selling_scene.tscn" id="6_gl3x5"]
@@ -47,15 +47,16 @@ anchor_left = 0.038194444
 anchor_top = 0.72376543
 anchor_right = 0.9670139
 anchor_bottom = 0.9552469
+theme = ExtResource("3_salk1")
 theme_override_constants/h_separation = 38
 theme_override_constants/v_separation = 22
 columns = 4
 metadata/_edit_use_anchors_ = true
 
 [node name="MiningButton" type="Button" parent="NavBar" unique_id=803090217]
+custom_minimum_size = Vector2(231, 56)
 layout_mode = 2
 toggle_mode = true
-icon = ExtResource("2_wpp88")
 script = ExtResource("4_oxlx6")
 screen_scene = ExtResource("5_k61yn")
 
@@ -72,18 +73,18 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button2" type="Button" parent="NavBar" unique_id=1373455585]
+custom_minimum_size = Vector2(231, 56)
 layout_mode = 2
-icon = ExtResource("2_wpp88")
 script = ExtResource("4_oxlx6")
 
 [node name="Button3" type="Button" parent="NavBar" unique_id=1841508136]
+custom_minimum_size = Vector2(231, 56)
 layout_mode = 2
-icon = ExtResource("2_wpp88")
 script = ExtResource("4_oxlx6")
 
 [node name="SellingButton" type="Button" parent="NavBar" unique_id=1573371999]
+custom_minimum_size = Vector2(231, 56)
 layout_mode = 2
-icon = ExtResource("2_wpp88")
 script = ExtResource("4_oxlx6")
 screen_scene = ExtResource("6_gl3x5")
 
@@ -100,23 +101,23 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Button5" type="Button" parent="NavBar" unique_id=1192374409]
+custom_minimum_size = Vector2(231, 56)
 layout_mode = 2
-icon = ExtResource("2_wpp88")
 script = ExtResource("4_oxlx6")
 
 [node name="Button6" type="Button" parent="NavBar" unique_id=500126175]
+custom_minimum_size = Vector2(231, 56)
 layout_mode = 2
-icon = ExtResource("2_wpp88")
 script = ExtResource("4_oxlx6")
 
 [node name="Button7" type="Button" parent="NavBar" unique_id=1200920719]
+custom_minimum_size = Vector2(231, 56)
 layout_mode = 2
-icon = ExtResource("2_wpp88")
 script = ExtResource("4_oxlx6")
 
 [node name="Button8" type="Button" parent="NavBar" unique_id=369288099]
+custom_minimum_size = Vector2(231, 56)
 layout_mode = 2
-icon = ExtResource("2_wpp88")
 script = ExtResource("4_oxlx6")
 
 [connection signal="pressed" from="NavBar/MiningButton" to="." method="_on_mining_button_pressed"]
