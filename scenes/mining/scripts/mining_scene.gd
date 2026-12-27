@@ -26,7 +26,7 @@ func _ready() -> void:
 	pulse_timer.wait_time = pulse_interval
 	pulse_timer.timeout.connect(fire_pulse)
 	
-	set_mining(true)
+	pulse_timer.start()
 	
 	
 func _process(_delta: float) -> void:
@@ -64,10 +64,3 @@ func fire_pulse() -> void:
 	asteroid.play_hit()
 	
 	
-func set_mining(active: bool) -> void:
-	if active:
-		if pulse_timer.is_stopped():
-			fire_pulse()
-			pulse_timer.start()
-	else:
-		pulse_timer.stop()

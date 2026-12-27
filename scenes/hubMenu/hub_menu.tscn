@@ -119,6 +119,3 @@ script = ExtResource("4_oxlx6")
 custom_minimum_size = Vector2(231, 56)
 layout_mode = 2
 script = ExtResource("4_oxlx6")
-
-[connection signal="pressed" from="NavBar/MiningButton" to="." method="_on_mining_button_pressed"]
-[connection signal="pressed" from="NavBar/SellingButton" to="." method="_on_selling_button_pressed"]
