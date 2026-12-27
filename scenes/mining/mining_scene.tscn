@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://brvrdrs17i688"]
 
 [ext_resource type="Script" uid="uid://bijurpb0dunib" path="res://scenes/mining/scripts/mining_scene.gd" id="1_bcc77"]
-[ext_resource type="Texture2D" uid="uid://bsajksvxplogt" path="res://assets/AsteroidField_beta_v2.png" id="2_7hfs6"]
+[ext_resource type="Texture2D" uid="uid://d1u2igsx5dw7n" path="res://assets/AsteroidField_beta_v3.png" id="2_t68cm"]
 [ext_resource type="Script" uid="uid://holl58s6m1j5" path="res://scenes/mining/scripts/spaceship.gd" id="4_bcc77"]
-[ext_resource type="Texture2D" uid="uid://cx42d6lkwk3nv" path="res://assets/AsteroidMain_beta_v1.png" id="5_t68cm"]
+[ext_resource type="Texture2D" uid="uid://bqnge06bn6icc" path="res://assets/AsteroidMain_beta_v2.png" id="5_xpmgy"]
 [ext_resource type="Texture2D" uid="uid://b0q02of7tbax7" path="res://assets/Ship_beta_v2.png" id="5_yj5ej"]
 [ext_resource type="Script" uid="uid://ddi5vycbd4o7" path="res://scenes/mining/scripts/asteroid.gd" id="6_t68cm"]
 
@@ -30,7 +30,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_7hfs6")
+texture = ExtResource("2_t68cm")
 expand_mode = 1
 stretch_mode = 6
 
@@ -56,7 +56,7 @@ offset_left = 691.0
 offset_top = 202.0
 offset_right = 885.0
 offset_bottom = 330.0
-texture = ExtResource("5_t68cm")
+texture = ExtResource("5_xpmgy")
 expand_mode = 1
 stretch_mode = 6
 script = ExtResource("6_t68cm")

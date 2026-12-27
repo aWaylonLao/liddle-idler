@@ -13,7 +13,18 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_c3v2x")
 
-[node name="Hub_Menu_Background" type="TextureRect" parent="." unique_id=925165570]
+[node name="Viewport" type="Control" parent="." unique_id=1103931134]
+unique_name_in_owner = true
+clip_contents = true
+anchors_preset = 0
+anchor_left = 0.035590276
+anchor_top = 0.043209877
+anchor_right = 0.9635417
+anchor_bottom = 0.65123457
+size_flags_vertical = 3
+metadata/_edit_use_anchors_ = true
+
+[node name="Background" type="TextureRect" parent="." unique_id=925165570]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -24,20 +35,25 @@ texture = ExtResource("1_p0eh7")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=354458265]
-layout_mode = 0
-offset_left = 31.0
-offset_top = 465.0
-offset_right = 1118.0
-offset_bottom = 529.0
-theme_override_constants/separation = 43
-alignment = 1
+[node name="NavBar" type="GridContainer" parent="." unique_id=506103535]
+unique_name_in_owner = true
+propagate_maximum_size = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.038194444
+anchor_top = 0.72376543
+anchor_right = 0.9670139
+anchor_bottom = 0.9552469
+theme_override_constants/h_separation = 38
+theme_override_constants/v_separation = 22
+columns = 4
+metadata/_edit_use_anchors_ = true
 
-[node name="MiningButton" type="Button" parent="HBoxContainer" unique_id=683393158]
+[node name="MiningButton" type="Button" parent="NavBar" unique_id=803090217]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[node name="Label" type="Label" parent="HBoxContainer/MiningButton" unique_id=2075201483]
+[node name="Label" type="Label" parent="NavBar/MiningButton" unique_id=719317952]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -49,41 +65,32 @@ text = "Mining"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button2" type="Button" parent="HBoxContainer" unique_id=1373455585]
+[node name="Button2" type="Button" parent="NavBar" unique_id=1373455585]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[node name="Button3" type="Button" parent="HBoxContainer" unique_id=1841508136]
+[node name="Button3" type="Button" parent="NavBar" unique_id=1841508136]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[node name="Button4" type="Button" parent="HBoxContainer" unique_id=1573371999]
+[node name="Button4" type="Button" parent="NavBar" unique_id=1573371999]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="." unique_id=806841072]
-layout_mode = 0
-offset_left = 31.0
-offset_top = 555.0
-offset_right = 1118.0
-offset_bottom = 619.0
-theme_override_constants/separation = 43
-alignment = 1
-
-[node name="Button" type="Button" parent="HBoxContainer2" unique_id=1192374409]
+[node name="Button5" type="Button" parent="NavBar" unique_id=1192374409]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[node name="Button2" type="Button" parent="HBoxContainer2" unique_id=500126175]
+[node name="Button6" type="Button" parent="NavBar" unique_id=500126175]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[node name="Button3" type="Button" parent="HBoxContainer2" unique_id=1200920719]
+[node name="Button7" type="Button" parent="NavBar" unique_id=1200920719]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[node name="Button4" type="Button" parent="HBoxContainer2" unique_id=369288099]
+[node name="Button8" type="Button" parent="NavBar" unique_id=369288099]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[connection signal="pressed" from="HBoxContainer/MiningButton" to="." method="_on_mining_button_pressed"]
+[connection signal="pressed" from="NavBar/MiningButton" to="." method="_on_mining_button_pressed"]
