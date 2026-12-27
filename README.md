@@ -53,12 +53,10 @@
 
 ## Design Notes
 
-- UI could be a viewport with menu below
 - Art style could be lived-in urban futuristic space
 
 ## ToDo
 - make a scene for selling
 - make a scene for customization
-- make a hub menu scene that branch out to the different scenes
 - figure out logic/system for buying/selling/upgrading
 - figure out logic/system for customization
