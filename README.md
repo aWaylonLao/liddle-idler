@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- **[Godot Engine 4.7](https://godotengine.org/download)**: the standard build. The .NET/C# build isn't needed because the project uses GDScript.
+- **[Godot Engine 4.7.2](https://godotengine.org/download/archive/4.7.2-stable/)**: the standard build. The .NET/C# build isn't needed because the project uses GDScript.
 - **[Git](https://git-scm.com/downloads)**: to clone the repo and contribute.
 - A GPU/driver that supports **OpenGL 3.3 / OpenGL ES 3.0**. The project uses the *Compatibility* renderer, so most hardware will work.
 
