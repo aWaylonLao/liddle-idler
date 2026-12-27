@@ -53,7 +53,7 @@ metadata/_edit_use_anchors_ = true
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[node name="Label" type="Label" parent="NavBar/MiningButton" unique_id=719317952]
+[node name="MineLabel" type="Label" parent="NavBar/MiningButton" unique_id=719317952]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -73,9 +73,21 @@ icon = ExtResource("2_wpp88")
 layout_mode = 2
 icon = ExtResource("2_wpp88")
 
-[node name="Button4" type="Button" parent="NavBar" unique_id=1573371999]
+[node name="SellingButton" type="Button" parent="NavBar" unique_id=1573371999]
 layout_mode = 2
 icon = ExtResource("2_wpp88")
+
+[node name="SellLabel" type="Label" parent="NavBar/SellingButton" unique_id=1463821610]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 21
+text = "Selling"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Button5" type="Button" parent="NavBar" unique_id=1192374409]
 layout_mode = 2
@@ -94,3 +106,4 @@ layout_mode = 2
 icon = ExtResource("2_wpp88")
 
 [connection signal="pressed" from="NavBar/MiningButton" to="." method="_on_mining_button_pressed"]
+[connection signal="pressed" from="NavBar/SellingButton" to="." method="_on_selling_button_pressed"]
