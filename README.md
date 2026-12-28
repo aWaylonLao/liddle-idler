@@ -56,8 +56,21 @@
 - Art style could be lived-in urban futuristic space
 
 ## ToDo
+<<<<<<< HEAD
 - make a scene for selling
 - make a scene for customization
 - figure out logic/system for buying/selling/upgrading
 - figure out logic/system for customization
 - Mining Scene. Temp ore send to total ore.
+=======
+- Create a scene for selling
+- Create a scene for customization
+- Update scenes inside of viewport look better/fit better within the window
+- Create shared game state — This keeps ore, currency, and upgrades independent of individual scenes and prevents resource loss when screens change.
+- Separate mining economy from visuals — This allows mining rules to continue independently of the visible scene and keeps gameplay logic separate from animations.
+- Validate mining pulse settings — This prevents invalid exported values from causing negative tween durations or inconsistent mining behavior.
+- Improve hub screen lifecycle — This prevents navigation from unexpectedly resetting or losing mining and other screen state.
+- Build buying, selling, and upgrading systems — This turns current placeholders into the core gameplay loop.
+- Add focused game tests — This catches regressions and verifies that idle-game systems behave predictably.
+- Implement saving and offline progression — This preserves player progress between sessions and adds value for an idle game.
+>>>>>>> refs/remotes/origin/main

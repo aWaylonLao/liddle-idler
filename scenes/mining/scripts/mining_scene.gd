@@ -29,8 +29,13 @@ func _ready() -> void:
 	# Set the laser firing interval.
 	pulse_timer.wait_time = pulse_interval
 	pulse_timer.timeout.connect(fire_pulse)
+<<<<<<< HEAD
 	# Start mining automatically.
 	set_mining(true)
+=======
+	
+	pulse_timer.start()
+>>>>>>> refs/remotes/origin/main
 	
 	
 func _process(_delta: float) -> void:
@@ -77,6 +82,7 @@ func fire_pulse() -> void:
 	asteroid.play_hit()
 	
 	
+<<<<<<< HEAD
 func set_mining(active: bool) -> void:
 	# Start mining if active.
 	if active:
@@ -94,3 +100,5 @@ func transfer_ore() -> int:
 	ore = 0
 	# Send collected ore back to the Hub Menu.
 	return collected_ore
+=======
+>>>>>>> refs/remotes/origin/main
