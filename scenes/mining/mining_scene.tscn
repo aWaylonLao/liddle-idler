@@ -79,7 +79,7 @@ offset_right = 94.0
 offset_bottom = 78.0
 theme_override_constants/separation = 15
 
-[node name="OreLabel" type="Label" parent="VBoxContainer" unique_id=2053302873]
+[node name="TempOreLabel" type="Label" parent="VBoxContainer" unique_id=2053302873]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Ore: 0"
