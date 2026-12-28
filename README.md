@@ -56,12 +56,6 @@
 - Art style could be lived-in urban futuristic space
 
 ## ToDo
-<<<<<<< HEAD
-- make a scene for selling
-- make a scene for customization
-- figure out logic/system for buying/selling/upgrading
-- figure out logic/system for customization
-=======
 - Create a scene for selling
 - Create a scene for customization
 - Update scenes inside of viewport look better/fit better within the window
@@ -72,4 +66,3 @@
 - Build buying, selling, and upgrading systems — This turns current placeholders into the core gameplay loop.
 - Add focused game tests — This catches regressions and verifies that idle-game systems behave predictably.
 - Implement saving and offline progression — This preserves player progress between sessions and adds value for an idle game.
->>>>>>> refs/remotes/origin/main
