@@ -56,6 +56,8 @@
 - Art style could be lived-in urban futuristic space
 
 ## ToDo
+- Create logic/system for buying/selling/upgrading
+- Create logic/system for customization
 - Create a scene for selling
 - Create a scene for customization
 - Update scenes inside of viewport look better/fit better within the window
